@@ -205,6 +205,9 @@
       <a name="width" val="3"/>
     </comp>
     <comp lib="0" loc="(240,230)" name="Splitter">
+      <a name="bit0" val="2"/>
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="1"/>
       <a name="fanout" val="3"/>
       <a name="incoming" val="3"/>
     </comp>
@@ -580,43 +583,43 @@
       <mc key="/display_1/display_row_9/display_led_9/RGBLED_1" pmap="398_82_104,398_82_104,398_82_104"/>
     </boardmap>
     <comp lib="0" loc="(520,220)" name="Constant">
-      <a name="value" val="0x9000240"/>
+      <a name="value" val="0x24000900"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,230)" name="Constant">
-      <a name="value" val="0x49201248"/>
+      <a name="value" val="0x124804920"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,240)" name="Constant">
-      <a name="value" val="0x249249249"/>
+      <a name="value" val="0x924924924"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,250)" name="Constant">
-      <a name="value" val="0x249249249"/>
+      <a name="value" val="0x924924924"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,260)" name="Constant">
-      <a name="value" val="0x249249249"/>
+      <a name="value" val="0x924924924"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,270)" name="Constant">
-      <a name="value" val="0x49249248"/>
+      <a name="value" val="0x124924920"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,280)" name="Constant">
-      <a name="value" val="0x9249240"/>
+      <a name="value" val="0x24924900"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,290)" name="Constant">
-      <a name="value" val="0x1249200"/>
+      <a name="value" val="0x4924800"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,300)" name="Constant">
-      <a name="value" val="0x249000"/>
+      <a name="value" val="0x924000"/>
       <a name="width" val="36"/>
     </comp>
     <comp lib="0" loc="(520,310)" name="Constant">
-      <a name="value" val="0x48000"/>
+      <a name="value" val="0x120000"/>
       <a name="width" val="36"/>
     </comp>
     <comp loc="(670,220)" name="display">
