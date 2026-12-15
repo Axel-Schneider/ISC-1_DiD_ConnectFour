@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="display_row"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="display_row">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="display_row"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="downloadBoard" val="GECKO5_EDUCATION"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="21" stroke="#000000" width="136" x="50" y="50"/>
+      <visible-rgbled height="10" path="/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="60" y="55"/>
+      <visible-rgbled height="10" path="/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="70" y="55"/>
+      <visible-rgbled height="10" path="/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="80" y="55"/>
+      <visible-rgbled height="10" path="/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="90" y="55"/>
+      <visible-rgbled height="10" path="/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="100" y="55"/>
+      <visible-rgbled height="10" path="/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="110" y="55"/>
+      <visible-rgbled height="10" path="/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="120" y="55"/>
+      <visible-rgbled height="10" path="/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="130" y="55"/>
+      <visible-rgbled height="10" path="/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="140" y="55"/>
+      <visible-rgbled height="10" path="/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="150" y="55"/>
+      <visible-rgbled height="10" path="/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="160" y="55"/>
+      <visible-rgbled height="10" path="/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="170" y="55"/>
+      <circ-anchor facing="east" x="50" y="60"/>
+      <circ-port dir="in" pin="410,370" x="50" y="60"/>
+    </appear>
+    <boardmap boardname="GECKO5_EDUCATION">
+      <mc key="/RGBLED_1" pmap="398_82_11,398_82_11,398_82_11"/>
+      <mc key="/RGBLED_2" pmap="398_82_10,398_82_10,398_82_10"/>
+    </boardmap>
+    <comp lib="0" loc="(410,370)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_1"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(530,370)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="3"/>
+      <a name="bit11" val="3"/>
+      <a name="bit12" val="4"/>
+      <a name="bit13" val="4"/>
+      <a name="bit14" val="4"/>
+      <a name="bit15" val="5"/>
+      <a name="bit16" val="5"/>
+      <a name="bit17" val="5"/>
+      <a name="bit18" val="6"/>
+      <a name="bit19" val="6"/>
+      <a name="bit2" val="0"/>
+      <a name="bit20" val="6"/>
+      <a name="bit21" val="7"/>
+      <a name="bit22" val="7"/>
+      <a name="bit23" val="7"/>
+      <a name="bit24" val="8"/>
+      <a name="bit25" val="8"/>
+      <a name="bit26" val="8"/>
+      <a name="bit27" val="9"/>
+      <a name="bit28" val="9"/>
+      <a name="bit29" val="9"/>
+      <a name="bit3" val="1"/>
+      <a name="bit30" val="10"/>
+      <a name="bit31" val="10"/>
+      <a name="bit32" val="10"/>
+      <a name="bit33" val="11"/>
+      <a name="bit34" val="11"/>
+      <a name="bit35" val="11"/>
+      <a name="bit4" val="1"/>
+      <a name="bit5" val="1"/>
+      <a name="bit6" val="2"/>
+      <a name="bit7" val="2"/>
+      <a name="bit8" val="2"/>
+      <a name="bit9" val="3"/>
+      <a name="facing" val="south"/>
+      <a name="fanout" val="12"/>
+      <a name="incoming" val="36"/>
+      <a name="spacing" val="3"/>
+    </comp>
+    <comp loc="(540,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_1"/>
+    </comp>
+    <comp loc="(570,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_2"/>
+    </comp>
+    <comp loc="(600,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_3"/>
+    </comp>
+    <comp loc="(630,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_4"/>
+    </comp>
+    <comp loc="(660,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_5"/>
+    </comp>
+    <comp loc="(690,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_6"/>
+    </comp>
+    <comp loc="(720,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_7"/>
+    </comp>
+    <comp loc="(750,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_8"/>
+    </comp>
+    <comp loc="(780,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_9"/>
+    </comp>
+    <comp loc="(810,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_10"/>
+    </comp>
+    <comp loc="(840,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_11"/>
+    </comp>
+    <comp loc="(870,400)" name="display_led">
+      <a name="facing" val="south"/>
+      <a name="label" val="display_led_12"/>
+    </comp>
+    <wire from="(410,370)" to="(530,370)"/>
+    <wire from="(540,390)" to="(540,400)"/>
+    <wire from="(570,390)" to="(570,400)"/>
+    <wire from="(600,390)" to="(600,400)"/>
+    <wire from="(630,390)" to="(630,400)"/>
+    <wire from="(660,390)" to="(660,400)"/>
+    <wire from="(690,390)" to="(690,400)"/>
+    <wire from="(720,390)" to="(720,400)"/>
+    <wire from="(750,390)" to="(750,400)"/>
+    <wire from="(780,390)" to="(780,400)"/>
+    <wire from="(810,390)" to="(810,400)"/>
+    <wire from="(840,390)" to="(840,400)"/>
+    <wire from="(870,390)" to="(870,400)"/>
+  </circuit>
+  <circuit name="display_led">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="display_led"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="20" stroke="#000000" width="30" x="50" y="50"/>
+      <visible-rgbled height="10" path="/RGBLED(280,210)" stroke-width="0" width="10" x="63" y="55"/>
+      <circ-anchor facing="east" x="50" y="60"/>
+      <circ-port dir="in" pin="240,230" x="50" y="60"/>
+    </appear>
+    <comp lib="0" loc="(240,230)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_1"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(240,230)" name="Splitter">
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="3"/>
+    </comp>
+    <comp lib="6" loc="(280,210)" name="RGBLED">
+      <a name="label" val="RGBLED_1"/>
+    </comp>
+    <wire from="(260,200)" to="(270,200)"/>
+    <wire from="(260,210)" to="(280,210)"/>
+    <wire from="(260,220)" to="(270,220)"/>
+    <wire from="(270,190)" to="(270,200)"/>
+    <wire from="(270,190)" to="(290,190)"/>
+    <wire from="(270,220)" to="(270,230)"/>
+    <wire from="(270,230)" to="(290,230)"/>
+    <wire from="(290,190)" to="(290,200)"/>
+    <wire from="(290,220)" to="(290,230)"/>
+  </circuit>
+  <circuit name="display">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="display"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="150"/>
+      <visible-rgbled height="10" path="/display_row(460,1140)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="150"/>
+      <rect fill="none" height="110" stroke="#000000" width="220" x="50" y="50"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,240)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="60"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,340)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="70"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,440)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="80"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,540)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="90"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,640)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="100"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,740)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="110"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,840)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="120"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,940)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="130"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(540,400)/RGBLED(280,210)" stroke-width="0" width="10" x="55" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(570,400)/RGBLED(280,210)" stroke-width="0" width="10" x="65" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(600,400)/RGBLED(280,210)" stroke-width="0" width="10" x="75" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(630,400)/RGBLED(280,210)" stroke-width="0" width="10" x="85" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(660,400)/RGBLED(280,210)" stroke-width="0" width="10" x="95" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(690,400)/RGBLED(280,210)" stroke-width="0" width="10" x="105" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(720,400)/RGBLED(280,210)" stroke-width="0" width="10" x="115" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(750,400)/RGBLED(280,210)" stroke-width="0" width="10" x="125" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(780,400)/RGBLED(280,210)" stroke-width="0" width="10" x="135" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(810,400)/RGBLED(280,210)" stroke-width="0" width="10" x="145" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(840,400)/RGBLED(280,210)" stroke-width="0" width="10" x="155" y="140"/>
+      <visible-rgbled height="10" path="/display_row(460,1040)/display_led(870,400)/RGBLED(280,210)" stroke-width="0" width="10" x="165" y="140"/>
+      <circ-anchor facing="east" x="50" y="60"/>
+      <circ-port dir="in" pin="310,1040" x="50" y="140"/>
+      <circ-port dir="in" pin="310,1140" x="50" y="150"/>
+      <circ-port dir="in" pin="310,240" x="50" y="60"/>
+      <circ-port dir="in" pin="310,340" x="50" y="70"/>
+      <circ-port dir="in" pin="310,440" x="50" y="80"/>
+      <circ-port dir="in" pin="310,540" x="50" y="90"/>
+      <circ-port dir="in" pin="310,640" x="50" y="100"/>
+      <circ-port dir="in" pin="310,740" x="50" y="110"/>
+      <circ-port dir="in" pin="310,840" x="50" y="120"/>
+      <circ-port dir="in" pin="310,940" x="50" y="130"/>
+    </appear>
+    <comp lib="0" loc="(310,1040)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_9"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,1140)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_10"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,240)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_1"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,340)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_2"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,440)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_3"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,540)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_4"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,640)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_5"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,740)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_6"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,840)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_7"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(310,940)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="Input_bus_8"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp loc="(460,1040)" name="display_row">
+      <a name="label" val="display_row_9"/>
+    </comp>
+    <comp loc="(460,1140)" name="display_row">
+      <a name="label" val="display_row_10"/>
+    </comp>
+    <comp loc="(460,240)" name="display_row">
+      <a name="label" val="display_row_1"/>
+    </comp>
+    <comp loc="(460,340)" name="display_row">
+      <a name="label" val="display_row_2"/>
+    </comp>
+    <comp loc="(460,440)" name="display_row">
+      <a name="label" val="display_row_3"/>
+    </comp>
+    <comp loc="(460,540)" name="display_row">
+      <a name="label" val="display_row_4"/>
+    </comp>
+    <comp loc="(460,640)" name="display_row">
+      <a name="label" val="display_row_5"/>
+    </comp>
+    <comp loc="(460,740)" name="display_row">
+      <a name="label" val="display_row_6"/>
+    </comp>
+    <comp loc="(460,840)" name="display_row">
+      <a name="label" val="display_row_7"/>
+    </comp>
+    <comp loc="(460,940)" name="display_row">
+      <a name="label" val="display_row_8"/>
+    </comp>
+    <wire from="(310,1040)" to="(460,1040)"/>
+    <wire from="(310,1140)" to="(460,1140)"/>
+    <wire from="(310,240)" to="(460,240)"/>
+    <wire from="(310,340)" to="(460,340)"/>
+    <wire from="(310,440)" to="(460,440)"/>
+    <wire from="(310,540)" to="(460,540)"/>
+    <wire from="(310,640)" to="(460,640)"/>
+    <wire from="(310,740)" to="(460,740)"/>
+    <wire from="(310,840)" to="(460,840)"/>
+    <wire from="(310,940)" to="(460,940)"/>
+  </circuit>
+  <circuit name="testing_display">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="testing_display"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="downloadBoard" val="GECKO5_EDUCATION"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <boardmap boardname="GECKO5_EDUCATION">
+      <mc key="/display_1/display_row_1/display_led_1/RGBLED_1" pmap="398_82_0,398_82_0,398_82_0"/>
+      <mc key="/display_1/display_row_1/display_led_10/RGBLED_1" pmap="398_82_9,398_82_9,398_82_9"/>
+      <mc key="/display_1/display_row_1/display_led_11/RGBLED_1" pmap="398_82_10,398_82_10,398_82_10"/>
+      <mc key="/display_1/display_row_1/display_led_12/RGBLED_1" pmap="398_82_11,398_82_11,398_82_11"/>
+      <mc key="/display_1/display_row_1/display_led_2/RGBLED_1" pmap="398_82_1,398_82_1,398_82_1"/>
+      <mc key="/display_1/display_row_1/display_led_3/RGBLED_1" pmap="398_82_2,398_82_2,398_82_2"/>
+      <mc key="/display_1/display_row_1/display_led_4/RGBLED_1" pmap="398_82_3,398_82_3,398_82_3"/>
+      <mc key="/display_1/display_row_1/display_led_5/RGBLED_1" pmap="398_82_4,398_82_4,398_82_4"/>
+      <mc key="/display_1/display_row_1/display_led_6/RGBLED_1" pmap="398_82_5,398_82_5,398_82_5"/>
+      <mc key="/display_1/display_row_1/display_led_7/RGBLED_1" pmap="398_82_6,398_82_6,398_82_6"/>
+      <mc key="/display_1/display_row_1/display_led_8/RGBLED_1" pmap="398_82_7,398_82_7,398_82_7"/>
+      <mc key="/display_1/display_row_1/display_led_9/RGBLED_1" pmap="398_82_8,398_82_8,398_82_8"/>
+      <mc key="/display_1/display_row_10/display_led_1/RGBLED_1" pmap="398_82_108,398_82_108,398_82_108"/>
+      <mc key="/display_1/display_row_10/display_led_10/RGBLED_1" pmap="398_82_117,398_82_117,398_82_117"/>
+      <mc key="/display_1/display_row_10/display_led_11/RGBLED_1" pmap="398_82_118,398_82_118,398_82_118"/>
+      <mc key="/display_1/display_row_10/display_led_12/RGBLED_1" pmap="398_82_119,398_82_119,398_82_119"/>
+      <mc key="/display_1/display_row_10/display_led_2/RGBLED_1" pmap="398_82_109,398_82_109,398_82_109"/>
+      <mc key="/display_1/display_row_10/display_led_3/RGBLED_1" pmap="398_82_110,398_82_110,398_82_110"/>
+      <mc key="/display_1/display_row_10/display_led_4/RGBLED_1" pmap="398_82_111,398_82_111,398_82_111"/>
+      <mc key="/display_1/display_row_10/display_led_5/RGBLED_1" pmap="398_82_112,398_82_112,398_82_112"/>
+      <mc key="/display_1/display_row_10/display_led_6/RGBLED_1" pmap="398_82_113,398_82_113,398_82_113"/>
+      <mc key="/display_1/display_row_10/display_led_7/RGBLED_1" pmap="398_82_114,398_82_114,398_82_114"/>
+      <mc key="/display_1/display_row_10/display_led_8/RGBLED_1" pmap="398_82_115,398_82_115,398_82_115"/>
+      <mc key="/display_1/display_row_10/display_led_9/RGBLED_1" pmap="398_82_116,398_82_116,398_82_116"/>
+      <mc key="/display_1/display_row_2/display_led_1/RGBLED_1" pmap="398_82_12,398_82_12,398_82_12"/>
+      <mc key="/display_1/display_row_2/display_led_10/RGBLED_1" pmap="398_82_21,398_82_21,398_82_21"/>
+      <mc key="/display_1/display_row_2/display_led_11/RGBLED_1" pmap="398_82_22,398_82_22,398_82_22"/>
+      <mc key="/display_1/display_row_2/display_led_12/RGBLED_1" pmap="398_82_23,398_82_23,398_82_23"/>
+      <mc key="/display_1/display_row_2/display_led_2/RGBLED_1" pmap="398_82_13,398_82_13,398_82_13"/>
+      <mc key="/display_1/display_row_2/display_led_3/RGBLED_1" pmap="398_82_14,398_82_14,398_82_14"/>
+      <mc key="/display_1/display_row_2/display_led_4/RGBLED_1" pmap="398_82_15,398_82_15,398_82_15"/>
+      <mc key="/display_1/display_row_2/display_led_5/RGBLED_1" pmap="398_82_16,398_82_16,398_82_16"/>
+      <mc key="/display_1/display_row_2/display_led_6/RGBLED_1" pmap="398_82_17,398_82_17,398_82_17"/>
+      <mc key="/display_1/display_row_2/display_led_7/RGBLED_1" pmap="398_82_18,398_82_18,398_82_18"/>
+      <mc key="/display_1/display_row_2/display_led_8/RGBLED_1" pmap="398_82_19,398_82_19,398_82_19"/>
+      <mc key="/display_1/display_row_2/display_led_9/RGBLED_1" pmap="398_82_20,398_82_20,398_82_20"/>
+      <mc key="/display_1/display_row_3/display_led_1/RGBLED_1" pmap="398_82_24,398_82_24,398_82_24"/>
+      <mc key="/display_1/display_row_3/display_led_10/RGBLED_1" pmap="398_82_33,398_82_33,398_82_33"/>
+      <mc key="/display_1/display_row_3/display_led_11/RGBLED_1" pmap="398_82_34,398_82_34,398_82_34"/>
+      <mc key="/display_1/display_row_3/display_led_12/RGBLED_1" pmap="398_82_35,398_82_35,398_82_35"/>
+      <mc key="/display_1/display_row_3/display_led_2/RGBLED_1" pmap="398_82_25,398_82_25,398_82_25"/>
+      <mc key="/display_1/display_row_3/display_led_3/RGBLED_1" pmap="398_82_26,398_82_26,398_82_26"/>
+      <mc key="/display_1/display_row_3/display_led_4/RGBLED_1" pmap="398_82_27,398_82_27,398_82_27"/>
+      <mc key="/display_1/display_row_3/display_led_5/RGBLED_1" pmap="398_82_28,398_82_28,398_82_28"/>
+      <mc key="/display_1/display_row_3/display_led_6/RGBLED_1" pmap="398_82_29,398_82_29,398_82_29"/>
+      <mc key="/display_1/display_row_3/display_led_7/RGBLED_1" pmap="398_82_30,398_82_30,398_82_30"/>
+      <mc key="/display_1/display_row_3/display_led_8/RGBLED_1" pmap="398_82_31,398_82_31,398_82_31"/>
+      <mc key="/display_1/display_row_3/display_led_9/RGBLED_1" pmap="398_82_32,398_82_32,398_82_32"/>
+      <mc key="/display_1/display_row_4/display_led_1/RGBLED_1" pmap="398_82_36,398_82_36,398_82_36"/>
+      <mc key="/display_1/display_row_4/display_led_10/RGBLED_1" pmap="398_82_45,398_82_45,398_82_45"/>
+      <mc key="/display_1/display_row_4/display_led_11/RGBLED_1" pmap="398_82_46,398_82_46,398_82_46"/>
+      <mc key="/display_1/display_row_4/display_led_12/RGBLED_1" pmap="398_82_47,398_82_47,398_82_47"/>
+      <mc key="/display_1/display_row_4/display_led_2/RGBLED_1" pmap="398_82_37,398_82_37,398_82_37"/>
+      <mc key="/display_1/display_row_4/display_led_3/RGBLED_1" pmap="398_82_38,398_82_38,398_82_38"/>
+      <mc key="/display_1/display_row_4/display_led_4/RGBLED_1" pmap="398_82_39,398_82_39,398_82_39"/>
+      <mc key="/display_1/display_row_4/display_led_5/RGBLED_1" pmap="398_82_40,398_82_40,398_82_40"/>
+      <mc key="/display_1/display_row_4/display_led_6/RGBLED_1" pmap="398_82_41,398_82_41,398_82_41"/>
+      <mc key="/display_1/display_row_4/display_led_7/RGBLED_1" pmap="398_82_42,398_82_42,398_82_42"/>
+      <mc key="/display_1/display_row_4/display_led_8/RGBLED_1" pmap="398_82_43,398_82_43,398_82_43"/>
+      <mc key="/display_1/display_row_4/display_led_9/RGBLED_1" pmap="398_82_44,398_82_44,398_82_44"/>
+      <mc key="/display_1/display_row_5/display_led_1/RGBLED_1" pmap="398_82_48,398_82_48,398_82_48"/>
+      <mc key="/display_1/display_row_5/display_led_10/RGBLED_1" pmap="398_82_57,398_82_57,398_82_57"/>
+      <mc key="/display_1/display_row_5/display_led_11/RGBLED_1" pmap="398_82_58,398_82_58,398_82_58"/>
+      <mc key="/display_1/display_row_5/display_led_12/RGBLED_1" pmap="398_82_59,398_82_59,398_82_59"/>
+      <mc key="/display_1/display_row_5/display_led_2/RGBLED_1" pmap="398_82_49,398_82_49,398_82_49"/>
+      <mc key="/display_1/display_row_5/display_led_3/RGBLED_1" pmap="398_82_50,398_82_50,398_82_50"/>
+      <mc key="/display_1/display_row_5/display_led_4/RGBLED_1" pmap="398_82_51,398_82_51,398_82_51"/>
+      <mc key="/display_1/display_row_5/display_led_5/RGBLED_1" pmap="398_82_52,398_82_52,398_82_52"/>
+      <mc key="/display_1/display_row_5/display_led_6/RGBLED_1" pmap="398_82_53,398_82_53,398_82_53"/>
+      <mc key="/display_1/display_row_5/display_led_7/RGBLED_1" pmap="398_82_54,398_82_54,398_82_54"/>
+      <mc key="/display_1/display_row_5/display_led_8/RGBLED_1" pmap="398_82_55,398_82_55,398_82_55"/>
+      <mc key="/display_1/display_row_5/display_led_9/RGBLED_1" pmap="398_82_56,398_82_56,398_82_56"/>
+      <mc key="/display_1/display_row_6/display_led_1/RGBLED_1" pmap="398_82_60,398_82_60,398_82_60"/>
+      <mc key="/display_1/display_row_6/display_led_10/RGBLED_1" pmap="398_82_69,398_82_69,398_82_69"/>
+      <mc key="/display_1/display_row_6/display_led_11/RGBLED_1" pmap="398_82_70,398_82_70,398_82_70"/>
+      <mc key="/display_1/display_row_6/display_led_12/RGBLED_1" pmap="398_82_71,398_82_71,398_82_71"/>
+      <mc key="/display_1/display_row_6/display_led_2/RGBLED_1" pmap="398_82_61,398_82_61,398_82_61"/>
+      <mc key="/display_1/display_row_6/display_led_3/RGBLED_1" pmap="398_82_62,398_82_62,398_82_62"/>
+      <mc key="/display_1/display_row_6/display_led_4/RGBLED_1" pmap="398_82_63,398_82_63,398_82_63"/>
+      <mc key="/display_1/display_row_6/display_led_5/RGBLED_1" pmap="398_82_64,398_82_64,398_82_64"/>
+      <mc key="/display_1/display_row_6/display_led_6/RGBLED_1" pmap="398_82_65,398_82_65,398_82_65"/>
+      <mc key="/display_1/display_row_6/display_led_7/RGBLED_1" pmap="398_82_66,398_82_66,398_82_66"/>
+      <mc key="/display_1/display_row_6/display_led_8/RGBLED_1" pmap="398_82_67,398_82_67,398_82_67"/>
+      <mc key="/display_1/display_row_6/display_led_9/RGBLED_1" pmap="398_82_68,398_82_68,398_82_68"/>
+      <mc key="/display_1/display_row_7/display_led_1/RGBLED_1" pmap="398_82_72,398_82_72,398_82_72"/>
+      <mc key="/display_1/display_row_7/display_led_10/RGBLED_1" pmap="398_82_81,398_82_81,398_82_81"/>
+      <mc key="/display_1/display_row_7/display_led_11/RGBLED_1" pmap="398_82_82,398_82_82,398_82_82"/>
+      <mc key="/display_1/display_row_7/display_led_12/RGBLED_1" pmap="398_82_83,398_82_83,398_82_83"/>
+      <mc key="/display_1/display_row_7/display_led_2/RGBLED_1" pmap="398_82_73,398_82_73,398_82_73"/>
+      <mc key="/display_1/display_row_7/display_led_3/RGBLED_1" pmap="398_82_74,398_82_74,398_82_74"/>
+      <mc key="/display_1/display_row_7/display_led_4/RGBLED_1" pmap="398_82_75,398_82_75,398_82_75"/>
+      <mc key="/display_1/display_row_7/display_led_5/RGBLED_1" pmap="398_82_76,398_82_76,398_82_76"/>
+      <mc key="/display_1/display_row_7/display_led_6/RGBLED_1" pmap="398_82_77,398_82_77,398_82_77"/>
+      <mc key="/display_1/display_row_7/display_led_7/RGBLED_1" pmap="398_82_78,398_82_78,398_82_78"/>
+      <mc key="/display_1/display_row_7/display_led_8/RGBLED_1" pmap="398_82_79,398_82_79,398_82_79"/>
+      <mc key="/display_1/display_row_7/display_led_9/RGBLED_1" pmap="398_82_80,398_82_80,398_82_80"/>
+      <mc key="/display_1/display_row_8/display_led_1/RGBLED_1" pmap="398_82_84,398_82_84,398_82_84"/>
+      <mc key="/display_1/display_row_8/display_led_10/RGBLED_1" pmap="398_82_93,398_82_93,398_82_93"/>
+      <mc key="/display_1/display_row_8/display_led_11/RGBLED_1" pmap="398_82_94,398_82_94,398_82_94"/>
+      <mc key="/display_1/display_row_8/display_led_12/RGBLED_1" pmap="398_82_95,398_82_95,398_82_95"/>
+      <mc key="/display_1/display_row_8/display_led_2/RGBLED_1" pmap="398_82_85,398_82_85,398_82_85"/>
+      <mc key="/display_1/display_row_8/display_led_3/RGBLED_1" pmap="398_82_86,398_82_86,398_82_86"/>
+      <mc key="/display_1/display_row_8/display_led_4/RGBLED_1" pmap="398_82_87,398_82_87,398_82_87"/>
+      <mc key="/display_1/display_row_8/display_led_5/RGBLED_1" pmap="398_82_88,398_82_88,398_82_88"/>
+      <mc key="/display_1/display_row_8/display_led_6/RGBLED_1" pmap="398_82_89,398_82_89,398_82_89"/>
+      <mc key="/display_1/display_row_8/display_led_7/RGBLED_1" pmap="398_82_90,398_82_90,398_82_90"/>
+      <mc key="/display_1/display_row_8/display_led_8/RGBLED_1" pmap="398_82_91,398_82_91,398_82_91"/>
+      <mc key="/display_1/display_row_8/display_led_9/RGBLED_1" pmap="398_82_92,398_82_92,398_82_92"/>
+      <mc key="/display_1/display_row_9/display_led_1/RGBLED_1" pmap="398_82_96,398_82_96,398_82_96"/>
+      <mc key="/display_1/display_row_9/display_led_10/RGBLED_1" pmap="398_82_105,398_82_105,398_82_105"/>
+      <mc key="/display_1/display_row_9/display_led_11/RGBLED_1" pmap="398_82_106,398_82_106,398_82_106"/>
+      <mc key="/display_1/display_row_9/display_led_12/RGBLED_1" pmap="398_82_107,398_82_107,398_82_107"/>
+      <mc key="/display_1/display_row_9/display_led_2/RGBLED_1" pmap="398_82_97,398_82_97,398_82_97"/>
+      <mc key="/display_1/display_row_9/display_led_3/RGBLED_1" pmap="398_82_98,398_82_98,398_82_98"/>
+      <mc key="/display_1/display_row_9/display_led_4/RGBLED_1" pmap="398_82_99,398_82_99,398_82_99"/>
+      <mc key="/display_1/display_row_9/display_led_5/RGBLED_1" pmap="398_82_100,398_82_100,398_82_100"/>
+      <mc key="/display_1/display_row_9/display_led_6/RGBLED_1" pmap="398_82_101,398_82_101,398_82_101"/>
+      <mc key="/display_1/display_row_9/display_led_7/RGBLED_1" pmap="398_82_102,398_82_102,398_82_102"/>
+      <mc key="/display_1/display_row_9/display_led_8/RGBLED_1" pmap="398_82_103,398_82_103,398_82_103"/>
+      <mc key="/display_1/display_row_9/display_led_9/RGBLED_1" pmap="398_82_104,398_82_104,398_82_104"/>
+    </boardmap>
+    <comp lib="0" loc="(520,220)" name="Constant">
+      <a name="value" val="0x9000240"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,230)" name="Constant">
+      <a name="value" val="0x49201248"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,240)" name="Constant">
+      <a name="value" val="0x249249249"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,250)" name="Constant">
+      <a name="value" val="0x249249249"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,260)" name="Constant">
+      <a name="value" val="0x249249249"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,270)" name="Constant">
+      <a name="value" val="0x49249248"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,280)" name="Constant">
+      <a name="value" val="0x9249240"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,290)" name="Constant">
+      <a name="value" val="0x1249200"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,300)" name="Constant">
+      <a name="value" val="0x249000"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp lib="0" loc="(520,310)" name="Constant">
+      <a name="value" val="0x48000"/>
+      <a name="width" val="36"/>
+    </comp>
+    <comp loc="(670,220)" name="display">
+      <a name="label" val="display_1"/>
+    </comp>
+    <wire from="(520,220)" to="(670,220)"/>
+    <wire from="(520,230)" to="(670,230)"/>
+    <wire from="(520,240)" to="(670,240)"/>
+    <wire from="(520,250)" to="(670,250)"/>
+    <wire from="(520,260)" to="(670,260)"/>
+    <wire from="(520,270)" to="(670,270)"/>
+    <wire from="(520,280)" to="(670,280)"/>
+    <wire from="(520,290)" to="(670,290)"/>
+    <wire from="(520,300)" to="(670,300)"/>
+    <wire from="(520,310)" to="(670,310)"/>
+  </circuit>
+</project>
