@@ -910,11 +910,11 @@
       <a name="label" val="p2_turn"/>
     </comp>
     <comp lib="0" loc="(510,660)" name="Constant">
-      <a name="value" val="0x4"/>
+      <a name="value" val="0x6"/>
       <a name="width" val="3"/>
     </comp>
     <comp lib="0" loc="(510,680)" name="Constant">
-      <a name="value" val="0x6"/>
+      <a name="value" val="0x4"/>
       <a name="width" val="3"/>
     </comp>
     <comp lib="0" loc="(600,50)" name="Constant">
