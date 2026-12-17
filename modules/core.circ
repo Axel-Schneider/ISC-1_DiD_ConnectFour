@@ -31,7 +31,6 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#display.circ" name="13"/>
   <lib desc="file#game_memory.circ" name="14"/>
   <main name="core"/>
   <options>
