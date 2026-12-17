@@ -23,7 +23,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#modules\display.circ" name="13"/>
+  <lib desc="file#display.circ" name="13"/>
   <main name="check_win"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -217,5 +217,119 @@
     <wire from="(730,620)" to="(740,620)"/>
     <wire from="(730,660)" to="(730,680)"/>
     <wire from="(730,680)" to="(740,680)"/>
+  </circuit>
+  <circuit name="check_draw">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="check_draw"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="8.0"/>
+    <comp lib="0" loc="(1020,230)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="draw"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(160,210)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="addr"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(160,280)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="value"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(160,340)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(160,90)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="reset"/>
+    </comp>
+    <comp lib="0" loc="(170,340)" name="Tunnel">
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(180,190)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(180,250)" name="Constant">
+      <a name="value" val="0x3f"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(230,300)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(590,270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(920,270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="1" loc="(260,200)" name="NOT Gate"/>
+    <comp lib="1" loc="(360,180)" name="AND Gate"/>
+    <comp lib="1" loc="(470,230)" name="OR Gate"/>
+    <comp lib="1" loc="(700,320)" name="NOT Gate"/>
+    <comp lib="1" loc="(770,340)" name="AND Gate"/>
+    <comp lib="1" loc="(840,320)" name="OR Gate"/>
+    <comp lib="3" loc="(220,200)" name="Comparator">
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="3" loc="(220,240)" name="Comparator">
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="3" loc="(270,290)" name="Comparator">
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="5" loc="(600,220)" name="D Flip-Flop">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp lib="5" loc="(930,220)" name="S-R Flip-Flop">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <wire from="(1000,200)" to="(1000,230)"/>
+    <wire from="(1000,230)" to="(1020,230)"/>
+    <wire from="(160,210)" to="(170,210)"/>
+    <wire from="(160,280)" to="(230,280)"/>
+    <wire from="(160,340)" to="(170,340)"/>
+    <wire from="(160,90)" to="(880,90)"/>
+    <wire from="(170,210)" to="(170,230)"/>
+    <wire from="(170,210)" to="(180,210)"/>
+    <wire from="(170,230)" to="(180,230)"/>
+    <wire from="(220,200)" to="(230,200)"/>
+    <wire from="(220,240)" to="(330,240)"/>
+    <wire from="(260,200)" to="(310,200)"/>
+    <wire from="(270,290)" to="(310,290)"/>
+    <wire from="(280,120)" to="(280,160)"/>
+    <wire from="(280,120)" to="(660,120)"/>
+    <wire from="(280,160)" to="(310,160)"/>
+    <wire from="(310,250)" to="(310,290)"/>
+    <wire from="(310,250)" to="(420,250)"/>
+    <wire from="(330,240)" to="(330,360)"/>
+    <wire from="(330,360)" to="(720,360)"/>
+    <wire from="(360,180)" to="(370,180)"/>
+    <wire from="(370,180)" to="(370,210)"/>
+    <wire from="(370,210)" to="(420,210)"/>
+    <wire from="(470,230)" to="(590,230)"/>
+    <wire from="(650,230)" to="(660,230)"/>
+    <wire from="(660,120)" to="(660,230)"/>
+    <wire from="(660,230)" to="(660,320)"/>
+    <wire from="(660,320)" to="(670,320)"/>
+    <wire from="(700,320)" to="(720,320)"/>
+    <wire from="(770,200)" to="(1000,200)"/>
+    <wire from="(770,200)" to="(770,300)"/>
+    <wire from="(770,300)" to="(790,300)"/>
+    <wire from="(770,340)" to="(790,340)"/>
+    <wire from="(840,320)" to="(850,320)"/>
+    <wire from="(850,230)" to="(850,320)"/>
+    <wire from="(850,230)" to="(920,230)"/>
+    <wire from="(880,300)" to="(950,300)"/>
+    <wire from="(880,90)" to="(880,300)"/>
+    <wire from="(950,280)" to="(950,300)"/>
+    <wire from="(980,230)" to="(1000,230)"/>
   </circuit>
 </project>
